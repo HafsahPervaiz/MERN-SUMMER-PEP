@@ -1,0 +1,40 @@
+.footer{
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: auto;
+  font-size: 18px;
+}
+
+.header{
+    background-color: black;
+    color: white;
+
+    padding: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.logo{
+    font-size: 25px;
+    font-weight: bold;
+}
+
+
+.navbar{
+    display: flex;
+    gap: 30px;
+
+    list-style: none;
+}
+
+
+.navbar a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
