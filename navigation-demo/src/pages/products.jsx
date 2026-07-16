@@ -1,22 +1,14 @@
-function Products(){
+import BookList from "../components/booklist";
 
-    return(
+function Products({ addToCart }) {
+  return (
+    <section className="popularBooks">
+      <h2>Popular Books</h2>
 
-        <>
+      <BookList addToCart={addToCart} />
 
-            <h1>Products 📚</h1>
-
-            <p>React Book - ₹499</p>
-
-            <p>JavaScript Guide - ₹399</p>
-
-            <p>Web Development - ₹599</p>
-
-
-        </>
-
-    )
-
+    </section>
+  );
 }
 
 export default Products;

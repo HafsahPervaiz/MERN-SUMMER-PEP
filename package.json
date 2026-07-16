@@ -1,0 +1,21 @@
+{
+  "name": "mern-summer-pep",
+  "version": "1.0.0",
+  "description": "",
+  "main": "exercise2.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HafsahPervaiz/MERN-SUMMER-PEP.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/HafsahPervaiz/MERN-SUMMER-PEP/issues"
+  },
+  "homepage": "https://github.com/HafsahPervaiz/MERN-SUMMER-PEP#readme"
+}

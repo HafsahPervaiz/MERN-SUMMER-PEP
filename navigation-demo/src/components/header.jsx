@@ -1,35 +1,27 @@
 import { Link } from "react-router-dom";
 
-function Header(){
+function Header({ cartCount }) {
+  return (
+    <header className="header">
 
-    return(
-        <header className="header">
+      <h2>My Book Store</h2>
 
-            <div>
-                MY BOOK STORE 📚
-            </div>
+      <nav className="navbar">
 
-            <nav>
-                <ul className="navbar">
+        <Link to="/">Home</Link>
 
-                    <li>
-                        <Link to="/">Home</Link>
-                    </li>
+        <Link to="/products">Products</Link>
 
-                    <li>
-                        <Link to="/products">Products</Link>
-                    </li>
+        <Link to="/about">About</Link>
 
-                    <li>
-                        <Link to="/about">About</Link>
-                    </li>
+        <Link to="/cart">
+          Cart ({cartCount})
+        </Link>
 
-                </ul>
-            </nav>
+      </nav>
 
-        </header>
-    )
-
+    </header>
+  );
 }
 
 export default Header;
